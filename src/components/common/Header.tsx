@@ -30,7 +30,7 @@ const Header = () => {
       </Link>
       <ul className="flex gap-20  md:gap-10 ">
         <Link to="/about">
-          <li className="">About</li>
+          <li className="">Aboutt</li>
         </Link>
 
         <Link to="/blog">
