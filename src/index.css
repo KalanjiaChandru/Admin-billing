@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer components{
+  .btn-coustom{
+    @apply bg-white py-2 px-5 rounded-2xl text-[#534dfa] cursor-pointer;
+
+  }
+  .btn-coustom:hover{
+    @apply bg-[#534dfa] shadow-md text-white;
+  }
+}
