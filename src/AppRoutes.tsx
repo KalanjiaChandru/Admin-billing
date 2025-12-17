@@ -5,6 +5,9 @@ import RootLayout from "./Layouts/RootLayout";
 import DashboardLayout from "./Layouts/DashboardLayout";
 import LandingPage from "./pages/unAuthorized/LandingPage";
 import About from "./components/common/About";
+import Register from "./pages/unAuthorized/Register";
+import AuthLayout from "./Layouts/AuthLayout";
+import Login from "./pages/unAuthorized/Login";
 
 const AppRoutes = createBrowserRouter([
   {
@@ -16,9 +19,8 @@ const AppRoutes = createBrowserRouter([
         element: <LandingPage />,
       },
       {
-        path:"/about",
-        element:<About/>
-
+        path: "/about",
+        element: <About />,
       },
       {
         path: "/dashboard",
@@ -33,6 +35,20 @@ const AppRoutes = createBrowserRouter([
             element: <Products />,
           },
         ],
+      },
+    ],
+  },
+  {
+    path: "/",
+    element: <AuthLayout />,
+    children: [
+      {
+        path: "/register",
+        element: <Register />,
+      },
+      {
+        path: "/login",
+        element: <Login />,
       },
     ],
   },
